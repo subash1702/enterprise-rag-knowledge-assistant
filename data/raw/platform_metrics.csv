@@ -1,0 +1,4 @@
+name,description,value,department
+Q&A Accuracy,Manual evaluation accuracy across enterprise questions,87,ai_platform
+Context Recall Lift,Ragas context recall lift compared with dense-only retrieval,14,ai_platform
+p95 Latency,Target p95 API latency in seconds with Redis cache,2,platform

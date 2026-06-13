@@ -1,0 +1,43 @@
+Validation performed:
+- Python syntax compile: PASSED for app/ and scripts/.
+- File manifest generated.
+- Full dependency runtime test was not executed in this sandbox because third-party packages are not installed here. Docker/GitHub CI are included to run dependency tests in a clean environment.
+
+Line counts:
+.env.example: 14 lines
+.github/workflows/ci.yml: 22 lines
+.gitignore: 10 lines
+Dockerfile.api: 11 lines
+Dockerfile.streamlit: 11 lines
+README.md: 205 lines
+app/__init__.py: 0 lines
+app/agents/__init__.py: 0 lines
+app/agents/graph.py: 125 lines
+app/agents/tools.py: 45 lines
+app/api/__init__.py: 0 lines
+app/api/main.py: 17 lines
+app/api/routes.py: 84 lines
+app/api/schemas.py: 36 lines
+app/core/__init__.py: 0 lines
+app/core/config.py: 38 lines
+app/core/llm.py: 34 lines
+app/core/logging.py: 10 lines
+app/db/__init__.py: 0 lines
+app/db/cache.py: 32 lines
+app/db/mongo.py: 44 lines
+app/db/sql.py: 29 lines
+app/ingestion/__init__.py: 0 lines
+app/ingestion/index_documents.py: 42 lines
+app/ingestion/loaders.py: 95 lines
+app/retrieval/__init__.py: 0 lines
+app/retrieval/hybrid.py: 137 lines
+app/retrieval/tokenization.py: 7 lines
+app/tests/__init__.py: 0 lines
+app/tests/test_retrieval.py: 19 lines
+app/ui/streamlit_app.py: 57 lines
+data/raw/company_ai_strategy.md: 11 lines
+data/raw/platform_metrics.csv: 4 lines
+data/raw/security_policy.md: 5 lines
+docker-compose.yml: 42 lines
+requirements.txt: 27 lines
+scripts/seed_sqlite.py: 44 lines
